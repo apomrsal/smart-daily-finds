@@ -530,8 +530,8 @@
         <div class="disclosure-banner">Affiliate Disclosure • Amazon Associates</div>
         <h2>Everyday Finds Worth Saving</h2>
         <p>
-          Browse our 8 featured picks across kitchen appliances, hydration, skincare, home organization,
-          cooking tools, and seasonal decor. Click any item to open its Amazon listing.
+          Browse our 11 featured picks across kitchen appliances, hydration, skincare, health &amp; recovery,
+          home organization, cooking tools, and seasonal decor. Click any item to open its Amazon listing.
         </p>
       </div>
     </section>
@@ -546,7 +546,7 @@
             aria-label="Search products"
           />
         </div>
-        <div class="results-meta" id="resultsMeta">Showing 8 of 8 products</div>
+        <div class="results-meta" id="resultsMeta">Showing 11 of 11 products</div>
       </div>
       <div class="category-bar" id="categoryBar" role="tablist" aria-label="Product categories"></div>
     </section>
@@ -570,7 +570,7 @@
           <div class="admin-actions">
             <button type="submit" class="btn-primary">Add to Session Preview</button>
             <button type="button" class="btn-secondary" id="copyJsonBtn">Copy Updated JSON</button>
-            <button type="button" class="btn-secondary" id="resetCatalogBtn">Reset to 8 Default Items</button>
+            <button type="button" class="btn-secondary" id="resetCatalogBtn">Reset to 11 Default Items</button>
           </div>
           <div class="status-msg" id="adminStatus"></div>
         </form>
@@ -660,6 +660,30 @@
         image: "images/holiday-cookie-cutters.jpg",
         affiliateUrl: "https://link.amazon/B09LfxfYG",
         summary: "Nested stainless steel cookie cutters in festive shapes for baking, dough, and treats."
+      },
+      {
+        id: "smart-rgb-string-lights",
+        title: "Smart RGB LED String Lights with App & Remote Control",
+        category: "Seasonal & Decor",
+        image: "images/smart-rgb-string-lights.jpg",
+        affiliateUrl: "https://link.amazon/B09lE98CS",
+        summary: "Color-changing LED string lights with app scenes, remote control, and timer modes for indoor or outdoor decor."
+      },
+      {
+        id: "toloco-em26-massage-gun",
+        title: "TOLOCO EM26 Percussion Deep Tissue Massage Gun",
+        category: "Health & Recovery",
+        image: "images/toloco-em26-massage-gun.jpg",
+        affiliateUrl: "https://link.amazon/B00YAXIFh",
+        summary: "Handheld percussion massage gun with touch display, multiple interchangeable heads, and deep-tissue muscle relief."
+      },
+      {
+        id: "hydrogel-collagen-mask",
+        title: "Bio-Collagen Overnight Hydrogel Face Mask (Clear Finish)",
+        category: "Beauty & Skincare",
+        image: "images/hydrogel-collagen-mask.jpg",
+        affiliateUrl: "https://link.amazon/B0gFPPdjc",
+        summary: "Overnight hydrogel face mask designed to stay on for 3-4 hours or overnight until transparent for deep hydration."
       }
     ];
 
@@ -854,7 +878,7 @@
         activeCategory = "All";
         renderCategories();
         renderCatalog();
-        adminStatus.textContent = "Reset catalog back to the 8 default products.";
+        adminStatus.textContent = "Reset catalog back to the 11 default products.";
       });
     }
 
